@@ -17,29 +17,29 @@ export default function Home() {
               </h1>
               <p>
                 Hi, I&#39;m Lincoln, a React/TypeScript/full-stack software engineer currently based in Saint Louis,
-                Missouri. Moving to San Diego County in 2027!
+                Missouri. Moving to San Diego County in 2027.
               </p>
               <br />
               <p>
-                I love dogs, traveling and everything media: managing my personal server, watching tv/movies & playing video games. Also, my store is open: <a className="underline text-indigo-400 hover:text-indigo-500 "
-                  href="https://www.sanrancho.com"
+                I love dogs, traveling and everything media: managing my personal server, watching tv/movies & playing video games. I work as a Software Engineer II at Inspira Financial, and in my free time, I sell minimalist cult merchandise on my storefront, <a className="underline text-indigo-400 hover:text-indigo-500"
+                  href="https://www.sanrancho.com?utm_source=lw"
                   target="_blank"
                   rel="noopener noreferrer"
-                >San Rancho</a> sells minimalist tees commemorating cults, camps and exclusive communities.
+                >San Rancho</a>.
               </p>
 
             </div>
           </div>
           <br />
 
-          <div className="w-full mx-auto">
+          {/* <div className="w-full mx-auto">
             <h2 className="font-mono font-bold text-2xl">
               Recent work experience
             </h2>
             <br />
             <Experience />
           </div>
-          <br />
+          <br /> */}
 
           {/* <div className="w-full">
             <h2 className="font-mono font-bold text-2xl">Personal projects</h2>
@@ -48,14 +48,14 @@ export default function Home() {
           </div>
           <br /> */}
 
-          <div className="w-full">
+          {/* <div className="w-full">
             <h2 className="font-mono font-bold text-2xl">
               Words to live by
             </h2>
             <br />
             <Quotes />
           </div>
-          <br />
+          <br /> */}
 
           <div className="w-full" id="form">
             <h2 className="font-mono font-bold text-2xl">Contact me</h2>
