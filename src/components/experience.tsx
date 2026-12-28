@@ -31,7 +31,7 @@ export default function Experience() {
             <div className="flex items-center gap-3 mb-4">
               <div>
                 <a
-                  className="hover:underline text-indigo-500"
+                  className="hover:underline text-sky-200"
                   href={item.url}
                   target="_blank"
                 >
@@ -68,8 +68,8 @@ export default function Experience() {
                     <Chip
                       label={chip.label}
                       url={chip.url}
-                      color="bg-indigo-400"
-                      hoverColor="bg-red-600"
+                      color="bg-sky-200"
+                      hoverColor="bg-sky-300"
                     />
                   </div>
                 ))}

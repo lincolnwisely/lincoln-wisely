@@ -63,13 +63,13 @@ export default function Quote() {
       {/* <button onClick={prevQuote} className="text-red hover:text-red-200 text-1xl">
           ←
         </button> */}
-      <div className="p-4 rounded-lg bg-indigo-500 h-full">
-        <blockquote className="mt-4 pl-4 border-l-3 border-white text-lg whitespace-pre-wrap">
+      <div className="p-4 rounded-lg bg-sky-200 h-full">
+        <blockquote className="mt-4 pl-4 border-l-3 border-black text-lg  text-black whitespace-pre-wrap">
           &quot;{leQuotes[0].message}&quot;
         </blockquote>
 
         <div className="flex flex-row justify-end">
-          <p className="text-right font-bold font-mono text-xl p-4">
+          <p className="text-right font-bold font-mono text-black text-xl p-4">
             - {leQuotes[0].author}
           </p>
           {/* <button onClick={nextQuote} className="flex-none text-red hover:text-red-200 text-xl">

@@ -1,72 +1,64 @@
 import Image from 'next/image';
 import ContactForm from '@/components/form';
 // import Experience from '@/components/experience';
-// import Quotes from '@/components/quotes';
+import Quotes from '@/components/quotes';
 // import Banner from '@/components/banner';
 
 export default function Home() {
   return (
-    <div>
+    <div className="mx-auto flex min-h-screen w-[90%] flex-col lg:w-1/2">
       {/* <Banner /> */}
-      <div className="font-sans grid grid-rows-[20px_1fr_20px] min-h-screen p-8 pb-20 sm:p-20">
-        <main className="flex flex-col gap-[32px] row-start-2  sm:items-start">
-          <div className="flex flex-col-reverse lg:flex-row justify-center font-medium">
-            <div className="w-full lg:pr-8 flex-center">
-              <h1 className="text-4xl text-left font-mono font-bold pb-8">
-                Lincoln Wisely
-              </h1>
-              <p>
-                Hi, I&#39;m Lincoln, a React/TypeScript/full-stack software engineer currently based in Saint Louis,
-                Missouri. Moving to San Diego County in 2027.
-              </p>
-              <br />
-              <p>
-                I love dogs, traveling and everything media: managing my personal server, watching tv/movies & playing video games. I work as a Software Engineer II at Inspira Financial, and in my free time, I sell minimalist cult merchandise on my storefront, <a className="underline text-indigo-400 hover:text-indigo-500"
-                  href="https://www.sanrancho.com?utm_source=lw"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >San Rancho</a>.
-              </p>
+      <main className="flex flex-1 flex-col gap-16 py-12 font-sans lg:py-24">
+        <section className="space-y-6 font-medium">
+          <h1 className="text-4xl text-left">
+            Lincoln Wisely
+          </h1>
+          <p>
+            Hi, I&#39;m Lincoln, a React/TypeScript/full-stack software engineer currently based in Saint Louis,
+            Missouri. Moving to San Diego County in Q2 of 2027.
+          </p>
 
-            </div>
-          </div>
+          <p>Currently, I work at Inspira Financial; previously at Plex, HLK and Manifest.</p>
+
+          <p>I love dogs, traveling, hiking, managing my personal server, watching tv/movies & playing video games. I sell cult merch at <a className="underline text-sky-200 hover:text-sky-300"
+            href="https://www.sanrancho.com?utm_source=lw"
+            target="_blank"
+            rel="noopener noreferrer"
+          >San Rancho</a>.</p>
+        </section>
+
+        {/* <div className="w-full mx-auto">
+          <h2 className="font-mono font-bold text-2xl">
+            Recent work experience
+          </h2>
           <br />
+          <Experience />
+        </div>
+        <br /> */}
 
-          {/* <div className="w-full mx-auto">
-            <h2 className="font-mono font-bold text-2xl">
-              Recent work experience
-            </h2>
-            <br />
-            <Experience />
-          </div>
-          <br /> */}
+        {/* <div className="w-full">
+          <h2 className="font-mono font-bold text-2xl">Personal projects</h2>
+          <br />
+          <Projects />
+        </div>
+        <br /> */}
 
-          {/* <div className="w-full">
-            <h2 className="font-mono font-bold text-2xl">Personal projects</h2>
-            <br />
-            <Projects />
-          </div>
-          <br /> */}
+        <div className="w-full">
+          <h2 className="font-mono font-bold text-2xl">
+            Words to live by
+          </h2>
+          <br />
+          <Quotes />
+        </div>
 
-          {/* <div className="w-full">
-            <h2 className="font-mono font-bold text-2xl">
-              Words to live by
-            </h2>
-            <br />
-            <Quotes />
-          </div>
-          <br /> */}
-
-          <div className="w-full" id="form">
-            <h2 className="font-mono font-bold text-2xl">Contact me</h2>
-            <br />
-            <ContactForm />
-          </div>
-        </main>
-      </div >
+        <section className="space-y-6" id="form">
+          <h2 className="font-mono font-bold text-2xl">Contact me</h2>
+          <ContactForm />
+        </section>
+      </main>
 
       <footer className="flex flex-col items-center">
-        <div className="flex justify-center p-4">
+        <div className="flex flex-wrap justify-center py-4">
           <a
             className="flex items-center m-2 hover:underline hover:underline-offset-4"
             href="https://github.com/lincolnwisely/"
@@ -130,12 +122,44 @@ export default function Home() {
             />
             Youtube
           </a>
+          <a
+            className="flex items-center p-2 hover:underline hover:underline-offset-4"
+            href="https://www.discogs.com/user/lincolnwisely"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <Image
+              aria-hidden
+              className="m-1"
+              src="/img/discogs.png"
+              alt="discogs icon"
+              width={22}
+              height={22}
+            />
+            Discogs
+          </a>
+          <a
+            className="flex items-center p-2 hover:underline hover:underline-offset-4"
+            href="https://watch.plex.tv/u/lincolnwisely"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <Image
+              aria-hidden
+              className="m-1"
+              src="/img/plex-logo.png"
+              alt="plex icon"
+              width={18}
+              height={18}
+            />
+            Plex
+          </a>
         </div>
 
         <div className="flex flex-row items-center justify-center p-4 opacity-30">
           <p>Copyright © {new Date().getFullYear()} Lincoln Wisely</p>
         </div>
       </footer>
-    </div >
+    </div>
   );
 }

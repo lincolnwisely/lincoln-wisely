@@ -1,8 +1,8 @@
 export default function Chip({
   label,
   url,
-  color = 'bg-indigo-400',
-  hoverColor = 'bg-indigo-500',
+  color = 'bg-sky-200',
+  hoverColor = 'bg-sky-300',
   textSize = 'text-xs',
 }: {
   label: string;
